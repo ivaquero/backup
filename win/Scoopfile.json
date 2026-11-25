@@ -9,21 +9,21 @@
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
             "Updated": {
-                "value": "\/Date(1795221703000)\/",
+                "value": "\/Date(1795567449000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年11月21日 8:41:43"
+                "DateTime": "2026年11月25日 8:44:09"
             },
-            "Manifests": 1719
+            "Manifests": 1721
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
             "Updated": {
-                "value": "\/Date(1795221709000)\/",
+                "value": "\/Date(1795570958000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年11月21日 8:41:49"
+                "DateTime": "2026年11月25日 9:42:38"
             },
-            "Manifests": 2475
+            "Manifests": 2479
         },
         {
             "Name": "nerd-fonts",
@@ -39,19 +39,19 @@
             "Name": "extras-cn",
             "Source": "https://github.com/Scoopforge/Extras-CN",
             "Updated": {
-                "value": "\/Date(1795222358000)\/",
+                "value": "\/Date(1795560045000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年11月21日 8:52:38"
+                "DateTime": "2026年11月25日 6:40:45"
             },
-            "Manifests": 95
+            "Manifests": 93
         },
         {
             "Name": "extras-plus",
             "Source": "https://github.com/Scoopforge/Extras-Plus",
             "Updated": {
-                "value": "\/Date(1795206290000)\/",
+                "value": "\/Date(1795559361000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年11月21日 4:24:50"
+                "DateTime": "2026年11月25日 6:29:21"
             },
             "Manifests": 62
         },
@@ -59,9 +59,9 @@
             "Name": "main-plus",
             "Source": "https://github.com/Scoopforge/Main-Plus",
             "Updated": {
-                "value": "\/Date(1795206400000)\/",
+                "value": "\/Date(1795559417000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年11月21日 4:26:40"
+                "DateTime": "2026年11月25日 6:30:17"
             },
             "Manifests": 41
         }
@@ -139,16 +139,16 @@
         },
         {
             "Name": "chatgpt",
-            "Version": "26.1117.3838.0",
+            "Version": "26.1120.5083.0",
             "Source": "extras",
-            "Updated": "\/Date(1795165232368)\/",
+            "Updated": "\/Date(1795513346186)\/",
             "Info": ""
         },
         {
             "Name": "codex",
-            "Version": "0.171.0",
+            "Version": "0.172.0",
             "Source": "main",
-            "Updated": "\/Date(1795165253524)\/",
+            "Updated": "\/Date(1795486696074)\/",
             "Info": ""
         },
         {
@@ -167,9 +167,9 @@
         },
         {
             "Name": "dbx",
-            "Version": "0.6.72",
+            "Version": "0.6.74",
             "Source": "extras",
-            "Updated": "\/Date(1795165262142)\/",
+            "Updated": "\/Date(1795532954335)\/",
             "Info": ""
         },
         {
@@ -188,9 +188,9 @@
         },
         {
             "Name": "dsh-official",
-            "Version": "0.2.2-rc.5",
+            "Version": "0.2.3-alpha.2",
             "Source": "extras-plus",
-            "Updated": "\/Date(1795053072938)\/",
+            "Updated": "\/Date(1795432250824)\/",
             "Info": ""
         },
         {
@@ -302,8 +302,8 @@
             "Name": "googlechrome",
             "Version": "158.0.8127.37",
             "Source": "extras",
-            "Updated": "\/Date(1794989795691)\/",
-            "Info": ""
+            "Updated": "\/Date(1795486426008)\/",
+            "Info": "Held package"
         },
         {
             "Name": "gopeed",
@@ -321,16 +321,16 @@
         },
         {
             "Name": "graphviz",
-            "Version": "16.1.1",
+            "Version": "16.1.2",
             "Source": "main",
-            "Updated": "\/Date(1794198563492)\/",
+            "Updated": "\/Date(1795259797167)\/",
             "Info": ""
         },
         {
             "Name": "handy",
-            "Version": "0.10.1",
+            "Version": "0.10.2",
             "Source": "extras",
-            "Updated": "\/Date(1794668068135)\/",
+            "Updated": "\/Date(1795513456077)\/",
             "Info": ""
         },
         {
@@ -370,10 +370,10 @@
         },
         {
             "Name": "kopuz",
-            "Version": "1.0.0",
+            "Version": "1.0.1",
             "Source": "extras",
-            "Updated": "\/Date(1795223710170)\/",
-            "Info": "Held package"
+            "Updated": "\/Date(1795489516098)\/",
+            "Info": ""
         },
         {
             "Name": "lazygit",
@@ -391,16 +391,16 @@
         },
         {
             "Name": "llmfit",
-            "Version": "1.1.20",
+            "Version": "1.1.21",
             "Source": "main",
-            "Updated": "\/Date(1793764252470)\/",
+            "Updated": "\/Date(1795486709007)\/",
             "Info": ""
         },
         {
             "Name": "localsend",
-            "Version": "1.18.2",
+            "Version": "1.19.0",
             "Source": "extras",
-            "Updated": "\/Date(1787457790254)\/",
+            "Updated": "\/Date(1795571098651)\/",
             "Info": ""
         },
         {
@@ -412,9 +412,9 @@
         },
         {
             "Name": "magpie-ai",
-            "Version": "0.1.3960",
+            "Version": "0.1.4572",
             "Source": "extras",
-            "Updated": "\/Date(1794819076386)\/",
+            "Updated": "\/Date(1795418636201)\/",
             "Info": ""
         },
         {
@@ -447,9 +447,9 @@
         },
         {
             "Name": "mise",
-            "Version": "2026.11.11",
+            "Version": "2026.11.14",
             "Source": "main",
-            "Updated": "\/Date(1795223721020)\/",
+            "Updated": "\/Date(1795533095392)\/",
             "Info": ""
         },
         {
@@ -461,9 +461,9 @@
         },
         {
             "Name": "msys2-cn",
-            "Version": "2026-09-27",
+            "Version": "2026-11-20",
             "Source": "extras-cn",
-            "Updated": "\/Date(1790590553106)\/",
+            "Updated": "\/Date(1795404827876)\/",
             "Info": ""
         },
         {
@@ -482,9 +482,9 @@
         },
         {
             "Name": "obs-studio-cn",
-            "Version": "33.0.2",
+            "Version": "33.0.3",
             "Source": "extras-cn",
-            "Updated": "\/Date(1795223740291)\/",
+            "Updated": "\/Date(1795405371976)\/",
             "Info": ""
         },
         {
@@ -510,16 +510,16 @@
         },
         {
             "Name": "onefetch",
-            "Version": "3.2.0",
+            "Version": "3.3.0",
             "Source": "extras",
-            "Updated": "\/Date(1793467342120)\/",
+            "Updated": "\/Date(1795405377360)\/",
             "Info": ""
         },
         {
             "Name": "openresearch",
-            "Version": "0.2.28",
+            "Version": "0.2.30",
             "Source": "main-plus",
-            "Updated": "\/Date(1795053408156)\/",
+            "Updated": "\/Date(1795432293398)\/",
             "Info": ""
         },
         {
@@ -538,9 +538,9 @@
         },
         {
             "Name": "oxfmt",
-            "Version": "0.79.0",
+            "Version": "0.80.0",
             "Source": "main",
-            "Updated": "\/Date(1794840431757)\/",
+            "Updated": "\/Date(1795487116488)\/",
             "Info": ""
         },
         {
@@ -552,9 +552,9 @@
         },
         {
             "Name": "oxlint",
-            "Version": "1.94.0",
+            "Version": "1.95.0",
             "Source": "main",
-            "Updated": "\/Date(1794840464558)\/",
+            "Updated": "\/Date(1795487172281)\/",
             "Info": ""
         },
         {
@@ -594,9 +594,9 @@
         },
         {
             "Name": "pnpm",
-            "Version": "12.22.0",
+            "Version": "12.23.0",
             "Source": "main",
-            "Updated": "\/Date(1794969189292)\/",
+            "Updated": "\/Date(1795405384927)\/",
             "Info": ""
         },
         {
@@ -608,9 +608,9 @@
         },
         {
             "Name": "postgresql",
-            "Version": "19.0-1",
+            "Version": "19.0-2",
             "Source": "main",
-            "Updated": "\/Date(1795165921024)\/",
+            "Updated": "\/Date(1795487239422)\/",
             "Info": ""
         },
         {
@@ -650,9 +650,9 @@
         },
         {
             "Name": "ripgrep",
-            "Version": "15.2.0",
+            "Version": "16.0.0",
             "Source": "main",
-            "Updated": "\/Date(1784172504940)\/",
+            "Updated": "\/Date(1795405387433)\/",
             "Info": ""
         },
         {
@@ -671,9 +671,9 @@
         },
         {
             "Name": "rumdl",
-            "Version": "0.3.5",
+            "Version": "0.3.6",
             "Source": "main",
-            "Updated": "\/Date(1795053422866)\/",
+            "Updated": "\/Date(1795571194831)\/",
             "Info": ""
         },
         {
@@ -748,16 +748,16 @@
         },
         {
             "Name": "stirlingpdf",
-            "Version": "3.4.0",
+            "Version": "3.5.0",
             "Source": "extras-plus",
-            "Updated": "\/Date(1795079119118)\/",
+            "Updated": "\/Date(1795405427417)\/",
             "Info": ""
         },
         {
             "Name": "telegram",
-            "Version": "7.4.4",
+            "Version": "7.4.6",
             "Source": "extras",
-            "Updated": "\/Date(1794621736785)\/",
+            "Updated": "\/Date(1795487602025)\/",
             "Info": ""
         },
         {
@@ -778,14 +778,14 @@
             "Name": "tor-browser",
             "Version": "16.0.1",
             "Source": "extras",
-            "Updated": "\/Date(1794323401818)\/",
-            "Info": ""
+            "Updated": "\/Date(1795571284945)\/",
+            "Info": "Held package"
         },
         {
             "Name": "ty",
-            "Version": "0.0.107",
+            "Version": "0.0.109",
             "Source": "main",
-            "Updated": "\/Date(1795053445596)\/",
+            "Updated": "\/Date(1795489431787)\/",
             "Info": ""
         },
         {
@@ -811,16 +811,16 @@
         },
         {
             "Name": "unsloth",
-            "Version": "0.1.921-beta",
+            "Version": "0.1.924-beta",
             "Source": "extras-plus",
-            "Updated": "\/Date(1795223746005)\/",
+            "Updated": "\/Date(1795571300908)\/",
             "Info": ""
         },
         {
             "Name": "uv",
-            "Version": "0.13.9",
+            "Version": "0.13.10",
             "Source": "main",
-            "Updated": "\/Date(1794926661925)\/",
+            "Updated": "\/Date(1795571317373)\/",
             "Info": ""
         },
         {
@@ -832,9 +832,9 @@
         },
         {
             "Name": "vibe",
-            "Version": "3.3.5",
+            "Version": "3.3.8",
             "Source": "extras-plus",
-            "Updated": "\/Date(1794621279615)\/",
+            "Updated": "\/Date(1795259786936)\/",
             "Info": ""
         },
         {
@@ -860,9 +860,9 @@
         },
         {
             "Name": "wechat",
-            "Version": "4.2.0.53",
+            "Version": "4.2.1.9",
             "Source": "extras",
-            "Updated": "\/Date(1794819105039)\/",
+            "Updated": "\/Date(1795571376918)\/",
             "Info": ""
         },
         {
@@ -923,9 +923,9 @@
         },
         {
             "Name": "yt-dlp",
-            "Version": "2026.10.26",
+            "Version": "2026.11.23",
             "Source": "main",
-            "Updated": "\/Date(1793067002033)\/",
+            "Updated": "\/Date(1795489460611)\/",
             "Info": ""
         },
         {
@@ -933,6 +933,13 @@
             "Version": "7.2.5.51704",
             "Source": "extras",
             "Updated": "\/Date(1793438902749)\/",
+            "Info": ""
+        },
+        {
+            "Name": "zotero",
+            "Version": "10.0.8",
+            "Source": "extras",
+            "Updated": "\/Date(1795233606481)\/",
             "Info": ""
         },
         {
