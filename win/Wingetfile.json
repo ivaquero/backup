@@ -1,6 +1,6 @@
 {
 	"$schema" : "https://aka.ms/winget-packages.schema.2.0.json",
-	"CreationDate" : "2026-11-25T09:50:33.407-00:00",
+	"CreationDate" : "2026-12-01T14:45:06.679-00:00",
 	"Sources" : 
 	[
 		{
@@ -68,9 +68,6 @@
 				},
 				{
 					"PackageIdentifier" : "NetEase.UURemote"
-				},
-				{
-					"PackageIdentifier" : "GeekUninstaller.GeekUninstaller"
 				},
 				{
 					"PackageIdentifier" : "Microsoft.VisualStudioCode"

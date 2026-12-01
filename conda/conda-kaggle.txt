@@ -1,5 +1,4 @@
-﻿control
-cvxpy
+﻿cvxpy
 diffeqpy
 dlib
 imbalanced-learn
