@@ -9,9 +9,9 @@
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
             "Updated": {
-                "value": "\/Date(1796099609000)\/",
+                "value": "\/Date(1796186033000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月1日 12:33:29"
+                "DateTime": "2026年12月2日 12:33:53"
             },
             "Manifests": 1732
         },
@@ -19,9 +19,9 @@
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
             "Updated": {
-                "value": "\/Date(1796099566000)\/",
+                "value": "\/Date(1796192057000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月1日 12:32:46"
+                "DateTime": "2026年12月2日 14:14:17"
             },
             "Manifests": 2479
         },
@@ -39,21 +39,21 @@
             "Name": "extras-cn",
             "Source": "https://github.com/Scoopforge/Extras-CN",
             "Updated": {
-                "value": "\/Date(1796094347000)\/",
+                "value": "\/Date(1796195144000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月1日 11:05:47"
+                "DateTime": "2026年12月2日 15:05:44"
             },
-            "Manifests": 93
+            "Manifests": 92
         },
         {
             "Name": "extras-plus",
             "Source": "https://github.com/Scoopforge/Extras-Plus",
             "Updated": {
-                "value": "\/Date(1796094403000)\/",
+                "value": "\/Date(1796191519000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月1日 11:06:43"
+                "DateTime": "2026年12月2日 14:05:19"
             },
-            "Manifests": 62
+            "Manifests": 65
         },
         {
             "Name": "main-plus",
@@ -103,6 +103,13 @@
             "Info": ""
         },
         {
+            "Name": "baidunetdisk",
+            "Version": "8.10.5.101",
+            "Source": "extras-cn",
+            "Updated": "\/Date(1796194141085)\/",
+            "Info": ""
+        },
+        {
             "Name": "bat",
             "Version": "0.27.0",
             "Source": "main",
@@ -146,9 +153,9 @@
         },
         {
             "Name": "codex",
-            "Version": "0.172.0",
+            "Version": "0.173.0",
             "Source": "main",
-            "Updated": "\/Date(1795486696074)\/",
+            "Updated": "\/Date(1796191597707)\/",
             "Info": ""
         },
         {
@@ -167,9 +174,9 @@
         },
         {
             "Name": "dbx",
-            "Version": "0.6.76",
+            "Version": "0.6.77",
             "Source": "extras",
-            "Updated": "\/Date(1795871633286)\/",
+            "Updated": "\/Date(1796191766169)\/",
             "Info": ""
         },
         {
@@ -370,9 +377,9 @@
         },
         {
             "Name": "kopuz",
-            "Version": "1.0.1",
+            "Version": "1.1.0",
             "Source": "extras",
-            "Updated": "\/Date(1795489516098)\/",
+            "Updated": "\/Date(1796131739411)\/",
             "Info": ""
         },
         {
@@ -447,9 +454,9 @@
         },
         {
             "Name": "mise",
-            "Version": "2026.11.16",
+            "Version": "2026.12.0",
             "Source": "main",
-            "Updated": "\/Date(1796043544882)\/",
+            "Updated": "\/Date(1796119000600)\/",
             "Info": ""
         },
         {
@@ -594,9 +601,9 @@
         },
         {
             "Name": "pnpm",
-            "Version": "12.25.1",
+            "Version": "12.26.0",
             "Source": "main",
-            "Updated": "\/Date(1796003639155)\/",
+            "Updated": "\/Date(1796182776005)\/",
             "Info": ""
         },
         {
@@ -615,9 +622,9 @@
         },
         {
             "Name": "powertoys",
-            "Version": "0.102.3101.0",
+            "Version": "0.102.3290.0",
             "Source": "extras",
-            "Updated": "\/Date(1793984306998)\/",
+            "Updated": "\/Date(1796119077859)\/",
             "Info": ""
         },
         {
@@ -719,6 +726,13 @@
             "Info": ""
         },
         {
+            "Name": "shfmt",
+            "Version": "3.15.0",
+            "Source": "main",
+            "Updated": "\/Date(1796183089260)\/",
+            "Info": ""
+        },
+        {
             "Name": "shotcut",
             "Version": "26.11.15",
             "Source": "extras",
@@ -761,6 +775,13 @@
             "Info": ""
         },
         {
+            "Name": "tencent-meeting",
+            "Version": "3.49.1.410",
+            "Source": "extras-cn",
+            "Updated": "\/Date(1796195225574)\/",
+            "Info": ""
+        },
+        {
             "Name": "termscp",
             "Version": "1.2.3",
             "Source": "main",
@@ -790,9 +811,9 @@
         },
         {
             "Name": "ty",
-            "Version": "0.0.115",
+            "Version": "1.0.0",
             "Source": "main",
-            "Updated": "\/Date(1796091101851)\/",
+            "Updated": "\/Date(1796183059125)\/",
             "Info": ""
         },
         {
@@ -817,17 +838,10 @@
             "Info": ""
         },
         {
-            "Name": "unsloth",
-            "Version": "0.1.926-beta",
-            "Source": "extras-plus",
-            "Updated": "\/Date(1796094561857)\/",
-            "Info": ""
-        },
-        {
             "Name": "uv",
-            "Version": "0.13.10",
+            "Version": "0.13.12",
             "Source": "main",
-            "Updated": "\/Date(1795571317373)\/",
+            "Updated": "\/Date(1796182793584)\/",
             "Info": ""
         },
         {
