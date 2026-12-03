@@ -1,6 +1,6 @@
 {
 	"$schema" : "https://aka.ms/winget-packages.schema.2.0.json",
-	"CreationDate" : "2026-12-02T15:03:03.135-00:00",
+	"CreationDate" : "2026-12-03T14:18:04.210-00:00",
 	"Sources" : 
 	[
 		{
@@ -20,9 +20,6 @@
 				},
 				{
 					"PackageIdentifier" : "Apple.iTunes"
-				},
-				{
-					"PackageIdentifier" : "Qingjian.Qingjian"
 				},
 				{
 					"PackageIdentifier" : "Nvidia.PhysX"
@@ -65,9 +62,6 @@
 				},
 				{
 					"PackageIdentifier" : "Microsoft.VisualStudioCode"
-				},
-				{
-					"PackageIdentifier" : "Mathpix.MathpixSnippingTool"
 				},
 				{
 					"PackageIdentifier" : "Microsoft.AppInstaller"

@@ -9,9 +9,9 @@
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
             "Updated": {
-                "value": "\/Date(1796186033000)\/",
+                "value": "\/Date(1796272372000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月2日 12:33:53"
+                "DateTime": "2026年12月3日 12:32:52"
             },
             "Manifests": 1732
         },
@@ -19,9 +19,9 @@
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
             "Updated": {
-                "value": "\/Date(1796192057000)\/",
+                "value": "\/Date(1796272447000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月2日 14:14:17"
+                "DateTime": "2026年12月3日 12:34:07"
             },
             "Manifests": 2479
         },
@@ -39,19 +39,19 @@
             "Name": "extras-cn",
             "Source": "https://github.com/Scoopforge/Extras-CN",
             "Updated": {
-                "value": "\/Date(1796195144000)\/",
+                "value": "\/Date(1796219551000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月2日 15:05:44"
+                "DateTime": "2026年12月2日 21:52:31"
             },
-            "Manifests": 92
+            "Manifests": 93
         },
         {
             "Name": "extras-plus",
             "Source": "https://github.com/Scoopforge/Extras-Plus",
             "Updated": {
-                "value": "\/Date(1796191519000)\/",
+                "value": "\/Date(1796218872000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月2日 14:05:19"
+                "DateTime": "2026年12月2日 21:41:12"
             },
             "Manifests": 65
         },
@@ -59,9 +59,9 @@
             "Name": "main-plus",
             "Source": "https://github.com/Scoopforge/Main-Plus",
             "Updated": {
-                "value": "\/Date(1796091470000)\/",
+                "value": "\/Date(1796209005000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月1日 10:17:50"
+                "DateTime": "2026年12月2日 18:56:45"
             },
             "Manifests": 41
         }
@@ -79,13 +79,6 @@
             "Version": "19.00",
             "Source": "main",
             "Updated": "\/Date(1781855236284)\/",
-            "Info": ""
-        },
-        {
-            "Name": "affinity",
-            "Version": "3.3.3.5004",
-            "Source": "extras-plus",
-            "Updated": "\/Date(1793668982271)\/",
             "Info": ""
         },
         {
@@ -454,9 +447,9 @@
         },
         {
             "Name": "mise",
-            "Version": "2026.12.0",
+            "Version": "2026.12.1",
             "Source": "main",
-            "Updated": "\/Date(1796119000600)\/",
+            "Updated": "\/Date(1796218890575)\/",
             "Info": ""
         },
         {
@@ -776,9 +769,9 @@
         },
         {
             "Name": "tencent-meeting",
-            "Version": "3.49.1.410",
+            "Version": "3.49.3.407",
             "Source": "extras-cn",
-            "Updated": "\/Date(1796195225574)\/",
+            "Updated": "\/Date(1796218934594)\/",
             "Info": ""
         },
         {
@@ -786,13 +779,6 @@
             "Version": "1.2.3",
             "Source": "main",
             "Updated": "\/Date(1795923750935)\/",
-            "Info": ""
-        },
-        {
-            "Name": "ting-es",
-            "Version": "26.11.1",
-            "Source": "extras-cn",
-            "Updated": "\/Date(1795932485836)\/",
             "Info": ""
         },
         {
@@ -838,6 +824,13 @@
             "Info": ""
         },
         {
+            "Name": "uuremote",
+            "Version": "4.49.0",
+            "Source": "extras-cn",
+            "Updated": "\/Date(1796219958902)\/",
+            "Info": ""
+        },
+        {
             "Name": "uv",
             "Version": "0.13.12",
             "Source": "main",
@@ -853,9 +846,9 @@
         },
         {
             "Name": "vibe",
-            "Version": "3.3.8",
+            "Version": "3.4.0",
             "Source": "extras-plus",
-            "Updated": "\/Date(1795259786936)\/",
+            "Updated": "\/Date(1796219059899)\/",
             "Info": ""
         },
         {
@@ -867,9 +860,9 @@
         },
         {
             "Name": "vscode",
-            "Version": "1.148.0",
+            "Version": "1.149.0",
             "Source": "extras",
-            "Updated": "\/Date(1795622835345)\/",
+            "Updated": "\/Date(1796219116984)\/",
             "Info": ""
         },
         {
@@ -926,13 +919,6 @@
             "Version": "1.2.1",
             "Source": "main-plus",
             "Updated": "\/Date(1781857157417)\/",
-            "Info": ""
-        },
-        {
-            "Name": "xnviewmp",
-            "Version": "1.12.3",
-            "Source": "extras",
-            "Updated": "\/Date(1794239656922)\/",
             "Info": ""
         },
         {
