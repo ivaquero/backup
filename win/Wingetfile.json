@@ -1,6 +1,6 @@
 {
 	"$schema" : "https://aka.ms/winget-packages.schema.2.0.json",
-	"CreationDate" : "2026-12-03T14:18:04.210-00:00",
+	"CreationDate" : "2026-12-05T12:07:10.276-00:00",
 	"Sources" : 
 	[
 		{
@@ -56,6 +56,9 @@
 				},
 				{
 					"PackageIdentifier" : "Microsoft.DotNet.DesktopRuntime.9"
+				},
+				{
+					"PackageIdentifier" : "Tencent.WorkBuddy"
 				},
 				{
 					"PackageIdentifier" : "NetEase.UURemote"
