@@ -1,4 +1,5 @@
 {
+  "chat.defaultModel": "group/smart-split",
   "window.nativeTabs": true,
   "window.restoreWindows": "all",
   "update.showReleaseNotes": false,
@@ -140,10 +141,9 @@
       "source.fixAll": "explicit",
       "source.organizeImports": "explicit"
     },
-    "editor.defaultFormatter": "charliermarsh.ruff"
   },
   "python.languageServer": "None",
-  "ruff.configuration": "pyproject.toml",
+  "ty.experimental.useUv": "on",
   // jupyter
   "jupyter.askForKernelRestart": false,
   "jupyter.exportWithOutputEnabled": true,
@@ -227,5 +227,5 @@
       ]
     }
   ],
-  "chat.disableAIFeatures": true
+  "chat.disableAIFeatures": true,
 }
