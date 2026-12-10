@@ -1,8 +1,9 @@
 {
-  "chat.defaultModel": "group/smart-split",
   "window.nativeTabs": true,
   "window.restoreWindows": "all",
   "update.showReleaseNotes": false,
+  "chat.defaultModel": "group/smart-split",
+  "chat.disableAIFeatures": true,
   "extensions.autoUpdate": "off",
   "extensions.allowed": {
     "*": true,
@@ -227,5 +228,9 @@
       ]
     }
   ],
-  "chat.disableAIFeatures": true,
+  "terminal.integrated.commandsToSkipShell": [
+    "language-julia.interrupt"
+  ],
+  "julia.symbolCacheDownload": true,
+  "julia.juliaup.install.hint": false,
 }

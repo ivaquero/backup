@@ -1,4 +1,4 @@
-adachishingo.open-with
+﻿adachishingo.open-with
 astral-sh.ty
 chrischinchilla.vscode-pandoc
 czhang03.unicode-math-input
@@ -6,6 +6,7 @@ evertjunior.mass-renamer
 foam.foam-vscode
 golang.go
 james-yu.latex-workshop
+julialang.language-julia
 mads-hartmann.bash-ide-vscode
 ms-python.python
 ms-python.vscode-python-envs
