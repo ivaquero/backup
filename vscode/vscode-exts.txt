@@ -1,6 +1,7 @@
-﻿adachishingo.open-with
+adachishingo.open-with
 astral-sh.ty
 chrischinchilla.vscode-pandoc
+chuckjonas.duckdb
 czhang03.unicode-math-input
 evertjunior.mass-renamer
 foam.foam-vscode
@@ -16,7 +17,6 @@ ms-vscode-remote.remote-ssh
 ms-vscode.cpptools
 ms-vscode.live-server
 ms-vscode.remote-explorer
-muhammad-ahmad.xlsx-viewer
 myriad-dreamin.tinymist
 pkief.material-icon-theme
 platformio.platformio-ide

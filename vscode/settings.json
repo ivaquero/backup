@@ -81,7 +81,9 @@
   "workbench.editorAssociations": {
     "*.md": "default",
     "*.csv": "default",
-    "*.plist": "default"
+    "*.plist": "default",
+    "*.parquet": "duckdb.dataFileViewer",
+    "*.xlsx": "duckdb.dataFileViewer"
   },
   "workbench.iconTheme": "material-icon-theme",
   "workbench.sideBar.location": "right",
@@ -233,4 +235,6 @@
   ],
   "julia.symbolCacheDownload": true,
   "julia.juliaup.install.hint": false,
+  "julia.enableTelemetry": true,
+  "julia.enableCrashReporter": true,
 }
