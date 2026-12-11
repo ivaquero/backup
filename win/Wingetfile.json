@@ -1,6 +1,6 @@
 {
 	"$schema" : "https://aka.ms/winget-packages.schema.2.0.json",
-	"CreationDate" : "2026-12-10T14:19:24.430-00:00",
+	"CreationDate" : "2026-12-11T10:04:37.916-00:00",
 	"Sources" : 
 	[
 		{
@@ -17,6 +17,9 @@
 				},
 				{
 					"PackageIdentifier" : "Apple.iTunes"
+				},
+				{
+					"PackageIdentifier" : "ByteDance.DoubaoWork"
 				},
 				{
 					"PackageIdentifier" : "ClashVergeRev.ClashVergeRev"
