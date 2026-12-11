@@ -83,7 +83,8 @@
     "*.csv": "default",
     "*.plist": "default",
     "*.parquet": "duckdb.dataFileViewer",
-    "*.xlsx": "duckdb.dataFileViewer"
+    "*.xlsx": "duckdb.dataFileViewer",
+    "*.tsv": "duckdb.dataFileViewer"
   },
   "workbench.iconTheme": "material-icon-theme",
   "workbench.sideBar.location": "right",
@@ -143,7 +144,7 @@
     "editor.codeActionsOnSave": {
       "source.fixAll": "explicit",
       "source.organizeImports": "explicit"
-    },
+    }
   },
   "python.languageServer": "None",
   "ty.experimental.useUv": "on",
@@ -159,7 +160,6 @@
   "[vue]": {
     "editor.defaultFormatter": "Vue.volar"
   },
-  "livePreview.notifyOnOpenLooseFile": false,
   // cpp
   "C_Cpp.autocompleteAddParentheses": true,
   "C_Cpp.default.cppStandard": "c++20",
@@ -236,5 +236,5 @@
   "julia.symbolCacheDownload": true,
   "julia.juliaup.install.hint": false,
   "julia.enableTelemetry": true,
-  "julia.enableCrashReporter": true,
+  "julia.enableCrashReporter": true
 }
