@@ -179,57 +179,6 @@
   "tinymist.formatterMode": "typstyle",
   "tinymist.lint.enabled": true,
   "tinymist.outputPath": "$root/articles/$name",
-  // latex
-  "[latex]": {
-    "editor.defaultFormatter": "James-Yu.latex-workshop"
-  },
-  "latex-workshop.bibtex-fields.sort.enabled": true,
-  "latex-workshop.bibtex-format.sort.enabled": true,
-  "latex-workshop.intellisense.unimathsymbols.enabled": true,
-  "latex-workshop.intellisense.update.aggressive.enabled": true,
-  "latex-workshop.latex.autoBuild.run": "onSave",
-  "latex-workshop.latex.autoClean.run": "onBuilt",
-  "latex-workshop.latex.clean.subfolder.enabled": true,
-  "latex-workshop.message.error.show": false,
-  "latex-workshop.message.warning.show": false,
-  "latex-workshop.view.pdf.internal.synctex.keybinding": "double-click",
-  "latex-workshop.view.pdf.viewer": "tab",
-  "latex-workshop.latex.tools": [
-    {
-      "name": "xelatex",
-      "command": "xelatex",
-      "args": [
-        "-synctex=1",
-        "-interaction=nonstopmode",
-        "-file-line-error",
-        "%DOC%"
-      ]
-    },
-    {
-      "name": "bibtex",
-      "command": "bibtex",
-      "args": [
-        "%DOCFILE%"
-      ]
-    }
-  ],
-  "latex-workshop.latex.recipes": [
-    {
-      "name": "xelatex",
-      "tools": [
-        "xelatex"
-      ]
-    },
-    {
-      "name": "xelatex -> bibtex -> xelatex*2",
-      "tools": [
-        "xelatex",
-        "bibtex",
-        "xelatex",
-        "xelatex"
-      ]
-    }
-  ],
   "terminal.integrated.commandsToSkipShell": [
     "language-julia.interrupt"
   ],
