@@ -3,7 +3,9 @@ diffeqpy
 dlib
 imbalanced-learn
 ipykernel
+ipywidgets
 monai
+opencv
 openpyxl
 plotly
 plotnine
@@ -12,5 +14,4 @@ pymc
 pymoo
 scikit-image
 torchvision
-ultralytics
 yfinance
