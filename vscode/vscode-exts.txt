@@ -1,5 +1,6 @@
-adachishingo.open-with
+﻿adachishingo.open-with
 astral-sh.ty
+charliermarsh.ruff
 chrischinchilla.vscode-pandoc
 chuckjonas.duckdb
 czhang03.unicode-math-input
