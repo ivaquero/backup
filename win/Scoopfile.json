@@ -9,19 +9,19 @@
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
             "Updated": {
-                "value": "\/Date(1797107163000)\/",
+                "value": "\/Date(1797169961000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月13日 4:26:03"
+                "DateTime": "2026年12月13日 21:52:41"
             },
-            "Manifests": 1746
+            "Manifests": 1755
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
             "Updated": {
-                "value": "\/Date(1797107142000)\/",
+                "value": "\/Date(1797165157000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月13日 4:25:42"
+                "DateTime": "2026年12月13日 20:32:37"
             },
             "Manifests": 2483
         },
@@ -39,9 +39,9 @@
             "Name": "extras-cn",
             "Source": "https://github.com/Scoopforge/Extras-CN",
             "Updated": {
-                "value": "\/Date(1797079593000)\/",
+                "value": "\/Date(1797168881000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月12日 20:46:33"
+                "DateTime": "2026年12月13日 21:34:41"
             },
             "Manifests": 93
         },
@@ -49,11 +49,11 @@
             "Name": "extras-plus",
             "Source": "https://github.com/Scoopforge/Extras-Plus",
             "Updated": {
-                "value": "\/Date(1797079596000)\/",
+                "value": "\/Date(1797142303000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月12日 20:46:36"
+                "DateTime": "2026年12月13日 14:11:43"
             },
-            "Manifests": 67
+            "Manifests": 68
         },
         {
             "Name": "main-plus",
@@ -125,23 +125,23 @@
         },
         {
             "Name": "cap",
-            "Version": "0.6.3",
+            "Version": "0.7.0",
             "Source": "extras-plus",
-            "Updated": "\/Date(1794483113719)\/",
+            "Updated": "\/Date(1797141090707)\/",
             "Info": ""
         },
         {
             "Name": "chatgpt",
-            "Version": "26.1209.2770.0",
+            "Version": "26.1209.5187.0",
             "Source": "extras",
-            "Updated": "\/Date(1797049421440)\/",
-            "Info": ""
+            "Updated": "\/Date(1797176064055)\/",
+            "Info": "Held package"
         },
         {
             "Name": "codex",
-            "Version": "0.177.3",
+            "Version": "0.177.4",
             "Source": "main",
-            "Updated": "\/Date(1797049481092)\/",
+            "Updated": "\/Date(1797141256406)\/",
             "Info": ""
         },
         {
@@ -160,9 +160,9 @@
         },
         {
             "Name": "dbx",
-            "Version": "0.6.79",
+            "Version": "0.6.80",
             "Source": "extras",
-            "Updated": "\/Date(1796882546671)\/",
+            "Updated": "\/Date(1797176092528)\/",
             "Info": ""
         },
         {
@@ -377,9 +377,9 @@
         },
         {
             "Name": "kopuz",
-            "Version": "1.2.0",
+            "Version": "1.2.1",
             "Source": "extras",
-            "Updated": "\/Date(1796615501226)\/",
+            "Updated": "\/Date(1797176132367)\/",
             "Info": ""
         },
         {
@@ -398,9 +398,9 @@
         },
         {
             "Name": "llmfit",
-            "Version": "1.1.22",
+            "Version": "1.1.23",
             "Source": "main",
-            "Updated": "\/Date(1796278609069)\/",
+            "Updated": "\/Date(1797141267909)\/",
             "Info": ""
         },
         {
@@ -748,9 +748,9 @@
         },
         {
             "Name": "stirlingpdf",
-            "Version": "3.5.0",
+            "Version": "3.6.0",
             "Source": "extras-plus",
-            "Updated": "\/Date(1795405427417)\/",
+            "Updated": "\/Date(1797141321432)\/",
             "Info": ""
         },
         {
@@ -887,6 +887,13 @@
             "Info": ""
         },
         {
+            "Name": "wordgit",
+            "Version": "0.15.2",
+            "Source": "extras-plus",
+            "Updated": "\/Date(1797177233852)\/",
+            "Info": ""
+        },
+        {
             "Name": "wpsoffice",
             "Version": "12.2.0.21179",
             "Source": "extras",
@@ -909,9 +916,9 @@
         },
         {
             "Name": "yt-dlp",
-            "Version": "2026.12.06",
+            "Version": "2026.12.12",
             "Source": "main",
-            "Updated": "\/Date(1796568664398)\/",
+            "Updated": "\/Date(1797141339997)\/",
             "Info": ""
         },
         {
