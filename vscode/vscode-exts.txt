@@ -9,6 +9,7 @@ foam.foam-vscode
 golang.go
 julialang.language-julia
 mads-hartmann.bash-ide-vscode
+mathworks.language-matlab
 ms-python.python
 ms-python.vscode-python-envs
 ms-toolsai.jupyter

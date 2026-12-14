@@ -157,12 +157,9 @@
   "[javascript]": {
     "editor.defaultFormatter": "vscode.typescript-language-features"
   },
-  "[vue]": {
-    "editor.defaultFormatter": "Vue.volar"
-  },
   // cpp
   "C_Cpp.autocompleteAddParentheses": true,
-  "C_Cpp.default.cppStandard": "c++20",
+  "C_Cpp.default.cppStandard": "c++17",
   "C_Cpp.default.cStandard": "c17",
   "C_Cpp.default.mergeConfigurations": true,
   // yaml
@@ -176,11 +173,11 @@
   },
   "tinymist.completion.triggerOnSnippetPlaceholders": true,
   "tinymist.exportPdf": "onDocumentHasTitle",
-  "tinymist.formatterMode": "typstyle",
   "tinymist.lint.enabled": true,
   "tinymist.outputPath": "$root/articles/$name",
   "terminal.integrated.commandsToSkipShell": [
-    "language-julia.interrupt"
+    "language-julia.interrupt",
+    "matlab.interrupt"
   ],
   "julia.symbolCacheDownload": true,
   "julia.juliaup.install.hint": false,
