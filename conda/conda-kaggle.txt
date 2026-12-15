@@ -1,5 +1,4 @@
 ﻿cvxpy
-diffeqpy
 dlib
 imbalanced-learn
 ipykernel

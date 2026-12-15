@@ -9,19 +9,19 @@
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
             "Updated": {
-                "value": "\/Date(1797169961000)\/",
+                "value": "\/Date(1797309057000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月13日 21:52:41"
+                "DateTime": "2026年12月15日 12:30:57"
             },
-            "Manifests": 1755
+            "Manifests": 1756
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
             "Updated": {
-                "value": "\/Date(1797165157000)\/",
+                "value": "\/Date(1797309092000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月13日 20:32:37"
+                "DateTime": "2026年12月15日 12:31:32"
             },
             "Manifests": 2483
         },
@@ -39,9 +39,9 @@
             "Name": "extras-cn",
             "Source": "https://github.com/Scoopforge/Extras-CN",
             "Updated": {
-                "value": "\/Date(1797168881000)\/",
+                "value": "\/Date(1797220384000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月13日 21:34:41"
+                "DateTime": "2026年12月14日 11:53:04"
             },
             "Manifests": 93
         },
@@ -49,9 +49,9 @@
             "Name": "extras-plus",
             "Source": "https://github.com/Scoopforge/Extras-Plus",
             "Updated": {
-                "value": "\/Date(1797142303000)\/",
+                "value": "\/Date(1797220061000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月13日 14:11:43"
+                "DateTime": "2026年12月14日 11:47:41"
             },
             "Manifests": 68
         },
@@ -59,11 +59,11 @@
             "Name": "main-plus",
             "Source": "https://github.com/Scoopforge/Main-Plus",
             "Updated": {
-                "value": "\/Date(1797079590000)\/",
+                "value": "\/Date(1797251048000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月12日 20:46:30"
+                "DateTime": "2026年12月14日 20:24:08"
             },
-            "Manifests": 43
+            "Manifests": 42
         }
     ],
     "apps": [
@@ -125,9 +125,9 @@
         },
         {
             "Name": "cap",
-            "Version": "0.7.0",
+            "Version": "0.7.1",
             "Source": "extras-plus",
-            "Updated": "\/Date(1797141090707)\/",
+            "Updated": "\/Date(1797233219238)\/",
             "Info": ""
         },
         {
@@ -160,9 +160,9 @@
         },
         {
             "Name": "dbx",
-            "Version": "0.6.80",
+            "Version": "0.6.81",
             "Source": "extras",
-            "Updated": "\/Date(1797176092528)\/",
+            "Updated": "\/Date(1797267425135)\/",
             "Info": ""
         },
         {
@@ -265,9 +265,9 @@
         },
         {
             "Name": "fzf",
-            "Version": "0.75.0",
+            "Version": "0.76.0",
             "Source": "main",
-            "Updated": "\/Date(1794148491975)\/",
+            "Updated": "\/Date(1797267428245)\/",
             "Info": ""
         },
         {
@@ -349,9 +349,9 @@
         },
         {
             "Name": "imagemagick-lean",
-            "Version": "7.1.2-37",
+            "Version": "7.1.2-38",
             "Source": "main",
-            "Updated": "\/Date(1796615482474)\/",
+            "Updated": "\/Date(1797233224259)\/",
             "Info": ""
         },
         {
@@ -398,9 +398,9 @@
         },
         {
             "Name": "llmfit",
-            "Version": "1.1.23",
+            "Version": "1.1.26",
             "Source": "main",
-            "Updated": "\/Date(1797141267909)\/",
+            "Updated": "\/Date(1797267431914)\/",
             "Info": ""
         },
         {
@@ -419,9 +419,9 @@
         },
         {
             "Name": "magpie-ai",
-            "Version": "0.1.5560",
+            "Version": "0.1.6157",
             "Source": "extras",
-            "Updated": "\/Date(1796615536450)\/",
+            "Updated": "\/Date(1797233734114)\/",
             "Info": ""
         },
         {
@@ -454,9 +454,9 @@
         },
         {
             "Name": "mise",
-            "Version": "2026.12.7",
+            "Version": "2026.12.8",
             "Source": "main",
-            "Updated": "\/Date(1797081814249)\/",
+            "Updated": "\/Date(1797257089900)\/",
             "Info": ""
         },
         {
@@ -538,9 +538,9 @@
         },
         {
             "Name": "oxfmt",
-            "Version": "0.82.0",
+            "Version": "0.83.0",
             "Source": "main",
-            "Updated": "\/Date(1796662979432)\/",
+            "Updated": "\/Date(1797257092840)\/",
             "Info": ""
         },
         {
@@ -552,9 +552,9 @@
         },
         {
             "Name": "oxlint",
-            "Version": "1.97.0",
+            "Version": "1.98.0",
             "Source": "main",
-            "Updated": "\/Date(1796662992458)\/",
+            "Updated": "\/Date(1797257108685)\/",
             "Info": ""
         },
         {
@@ -587,9 +587,9 @@
         },
         {
             "Name": "pixi",
-            "Version": "0.86.0",
+            "Version": "0.87.0",
             "Source": "main",
-            "Updated": "\/Date(1796347775742)\/",
+            "Updated": "\/Date(1797300556287)\/",
             "Info": ""
         },
         {
@@ -748,9 +748,9 @@
         },
         {
             "Name": "stirlingpdf",
-            "Version": "3.6.0",
+            "Version": "3.6.1",
             "Source": "extras-plus",
-            "Updated": "\/Date(1797141321432)\/",
+            "Updated": "\/Date(1797233257061)\/",
             "Info": ""
         },
         {
@@ -762,9 +762,9 @@
         },
         {
             "Name": "tencent-meeting",
-            "Version": "3.49.3.407",
+            "Version": "3.50.0.441",
             "Source": "extras-cn",
-            "Updated": "\/Date(1796218934594)\/",
+            "Updated": "\/Date(1797233299481)\/",
             "Info": ""
         },
         {
@@ -860,9 +860,9 @@
         },
         {
             "Name": "wechat",
-            "Version": "4.2.1.52",
+            "Version": "4.2.1.53",
             "Source": "extras",
-            "Updated": "\/Date(1796794454044)\/",
+            "Updated": "\/Date(1797257089576)\/",
             "Info": ""
         },
         {
