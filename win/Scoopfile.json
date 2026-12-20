@@ -9,21 +9,21 @@
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
             "Updated": {
-                "value": "\/Date(1797309057000)\/",
+                "value": "\/Date(1797769528000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月15日 12:30:57"
+                "DateTime": "2026年12月20日 20:25:28"
             },
-            "Manifests": 1756
+            "Manifests": 1761
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
             "Updated": {
-                "value": "\/Date(1797309092000)\/",
+                "value": "\/Date(1797769520000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月15日 12:31:32"
+                "DateTime": "2026年12月20日 20:25:20"
             },
-            "Manifests": 2483
+            "Manifests": 2484
         },
         {
             "Name": "nerd-fonts",
@@ -39,31 +39,31 @@
             "Name": "extras-cn",
             "Source": "https://github.com/Scoopforge/Extras-CN",
             "Updated": {
-                "value": "\/Date(1797220384000)\/",
+                "value": "\/Date(1797700416000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月14日 11:53:04"
+                "DateTime": "2026年12月20日 1:13:36"
             },
-            "Manifests": 93
+            "Manifests": 94
         },
         {
             "Name": "extras-plus",
             "Source": "https://github.com/Scoopforge/Extras-Plus",
             "Updated": {
-                "value": "\/Date(1797220061000)\/",
+                "value": "\/Date(1797743186000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月14日 11:47:41"
+                "DateTime": "2026年12月20日 13:06:26"
             },
-            "Manifests": 68
+            "Manifests": 73
         },
         {
             "Name": "main-plus",
             "Source": "https://github.com/Scoopforge/Main-Plus",
             "Updated": {
-                "value": "\/Date(1797251048000)\/",
+                "value": "\/Date(1797700131000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月14日 20:24:08"
+                "DateTime": "2026年12月20日 1:08:51"
             },
-            "Manifests": 42
+            "Manifests": 43
         }
     ],
     "apps": [
@@ -79,6 +79,13 @@
             "Version": "19.00",
             "Source": "main",
             "Updated": "\/Date(1781855236284)\/",
+            "Info": ""
+        },
+        {
+            "Name": "affinity",
+            "Version": "3.3.4.5118",
+            "Source": "extras-plus",
+            "Updated": "\/Date(1797494533844)\/",
             "Info": ""
         },
         {
@@ -139,10 +146,10 @@
         },
         {
             "Name": "codex",
-            "Version": "0.177.4",
+            "Version": "0.178.0",
             "Source": "main",
-            "Updated": "\/Date(1797141256406)\/",
-            "Info": ""
+            "Updated": "\/Date(1797391394502)\/",
+            "Info": "Held package"
         },
         {
             "Name": "cuda",
@@ -160,9 +167,9 @@
         },
         {
             "Name": "dbx",
-            "Version": "0.6.81",
+            "Version": "0.6.83",
             "Source": "extras",
-            "Updated": "\/Date(1797267425135)\/",
+            "Updated": "\/Date(1797487194545)\/",
             "Info": ""
         },
         {
@@ -181,9 +188,9 @@
         },
         {
             "Name": "draw.io",
-            "Version": "32.8.0",
+            "Version": "32.8.8",
             "Source": "extras",
-            "Updated": "\/Date(1796306466887)\/",
+            "Updated": "\/Date(1797328923852)\/",
             "Info": ""
         },
         {
@@ -223,9 +230,9 @@
         },
         {
             "Name": "fastfetch",
-            "Version": "2.72.0",
+            "Version": "2.73.1",
             "Source": "main",
-            "Updated": "\/Date(1795871647382)\/",
+            "Updated": "\/Date(1797731622775)\/",
             "Info": ""
         },
         {
@@ -251,9 +258,9 @@
         },
         {
             "Name": "fresh",
-            "Version": "0.5.11",
+            "Version": "0.5.13",
             "Source": "main",
-            "Updated": "\/Date(1796868507553)\/",
+            "Updated": "\/Date(1797603321151)\/",
             "Info": ""
         },
         {
@@ -271,10 +278,24 @@
             "Info": ""
         },
         {
+            "Name": "genoffice",
+            "Version": "0.14.1121",
+            "Source": "extras-plus",
+            "Updated": "\/Date(1797582088737)\/",
+            "Info": ""
+        },
+        {
+            "Name": "geosketch",
+            "Version": "0.3.9",
+            "Source": "extras-plus",
+            "Updated": "\/Date(1797658222142)\/",
+            "Info": ""
+        },
+        {
             "Name": "gh",
-            "Version": "2.107.0",
+            "Version": "2.108.0",
             "Source": "main",
-            "Updated": "\/Date(1796954564783)\/",
+            "Updated": "\/Date(1797487235479)\/",
             "Info": ""
         },
         {
@@ -295,8 +316,8 @@
             "Name": "googlechrome",
             "Version": "159.0.8154.59",
             "Source": "extras",
-            "Updated": "\/Date(1796913179281)\/",
-            "Info": ""
+            "Updated": "\/Date(1797391322889)\/",
+            "Info": "Held package"
         },
         {
             "Name": "gopeed",
@@ -327,6 +348,13 @@
             "Info": ""
         },
         {
+            "Name": "grit",
+            "Version": "0.1.0",
+            "Source": "main-plus",
+            "Updated": "\/Date(1797398740119)\/",
+            "Info": ""
+        },
+        {
             "Name": "handy",
             "Version": "0.10.3",
             "Source": "extras",
@@ -341,10 +369,17 @@
             "Info": ""
         },
         {
+            "Name": "hyperframes-studio",
+            "Version": "1846",
+            "Source": "extras-plus",
+            "Updated": "\/Date(1797752697090)\/",
+            "Info": "Held package"
+        },
+        {
             "Name": "i4tools",
-            "Version": "9.22.032",
+            "Version": "9.25.017",
             "Source": "extras-cn",
-            "Updated": "\/Date(1794148560079)\/",
+            "Updated": "\/Date(1797581545054)\/",
             "Info": ""
         },
         {
@@ -370,16 +405,16 @@
         },
         {
             "Name": "kicad-cn",
-            "Version": "10.0.8",
+            "Version": "10.0.9",
             "Source": "extras-cn",
-            "Updated": "\/Date(1797051865816)\/",
+            "Updated": "\/Date(1797440243662)\/",
             "Info": ""
         },
         {
             "Name": "kopuz",
-            "Version": "1.2.1",
+            "Version": "1.3.0",
             "Source": "extras",
-            "Updated": "\/Date(1797176132367)\/",
+            "Updated": "\/Date(1797731977940)\/",
             "Info": ""
         },
         {
@@ -454,9 +489,9 @@
         },
         {
             "Name": "mise",
-            "Version": "2026.12.8",
+            "Version": "2026.12.14",
             "Source": "main",
-            "Updated": "\/Date(1797257089900)\/",
+            "Updated": "\/Date(1797732179973)\/",
             "Info": ""
         },
         {
@@ -468,9 +503,9 @@
         },
         {
             "Name": "msys2-cn",
-            "Version": "2026-11-20",
+            "Version": "2026-12-16",
             "Source": "extras-cn",
-            "Updated": "\/Date(1795404827876)\/",
+            "Updated": "\/Date(1797603379220)\/",
             "Info": ""
         },
         {
@@ -503,16 +538,16 @@
         },
         {
             "Name": "ollama-full",
-            "Version": "0.40.21",
+            "Version": "0.40.22",
             "Source": "extras",
-            "Updated": "\/Date(1796913789435)\/",
+            "Updated": "\/Date(1797398628407)\/",
             "Info": "Held package"
         },
         {
             "Name": "onefetch",
-            "Version": "3.4.0",
+            "Version": "3.5.0",
             "Source": "extras",
-            "Updated": "\/Date(1797117003613)\/",
+            "Updated": "\/Date(1797731942628)\/",
             "Info": ""
         },
         {
@@ -559,9 +594,9 @@
         },
         {
             "Name": "pandoc",
-            "Version": "3.14",
+            "Version": "3.15",
             "Source": "main",
-            "Updated": "\/Date(1794483089415)\/",
+            "Updated": "\/Date(1797515969718)\/",
             "Info": ""
         },
         {
@@ -579,13 +614,6 @@
             "Info": ""
         },
         {
-            "Name": "perl",
-            "Version": "5.42.3.1",
-            "Source": "main",
-            "Updated": "\/Date(1786963884991)\/",
-            "Info": ""
-        },
-        {
             "Name": "pixi",
             "Version": "0.87.0",
             "Source": "main",
@@ -594,9 +622,9 @@
         },
         {
             "Name": "pnpm",
-            "Version": "12.29.0",
+            "Version": "12.30.1",
             "Source": "main",
-            "Updated": "\/Date(1796868527090)\/",
+            "Updated": "\/Date(1797516011057)\/",
             "Info": ""
         },
         {
@@ -657,9 +685,9 @@
         },
         {
             "Name": "ruff",
-            "Version": "0.17.7",
+            "Version": "0.17.8",
             "Source": "main",
-            "Updated": "\/Date(1796948237979)\/",
+            "Updated": "\/Date(1797569532183)\/",
             "Info": ""
         },
         {
@@ -671,9 +699,9 @@
         },
         {
             "Name": "rustup",
-            "Version": "1.29.3",
+            "Version": "1.29.4",
             "Source": "main",
-            "Updated": "\/Date(1793764280790)\/",
+            "Updated": "\/Date(1797569372541)\/",
             "Info": ""
         },
         {
@@ -727,9 +755,9 @@
         },
         {
             "Name": "sigil",
-            "Version": "2.8.6",
+            "Version": "2.8.7",
             "Source": "extras",
-            "Updated": "\/Date(1794294114822)\/",
+            "Updated": "\/Date(1797647130493)\/",
             "Info": ""
         },
         {
@@ -741,23 +769,16 @@
         },
         {
             "Name": "starship",
-            "Version": "1.28.0",
+            "Version": "1.28.1",
             "Source": "main",
-            "Updated": "\/Date(1796615542723)\/",
-            "Info": ""
-        },
-        {
-            "Name": "stirlingpdf",
-            "Version": "3.6.1",
-            "Source": "extras-plus",
-            "Updated": "\/Date(1797233257061)\/",
+            "Updated": "\/Date(1797731644338)\/",
             "Info": ""
         },
         {
             "Name": "telegram",
-            "Version": "7.5.2",
+            "Version": "7.5.3",
             "Source": "extras",
-            "Updated": "\/Date(1796794380188)\/",
+            "Updated": "\/Date(1797357272527)\/",
             "Info": ""
         },
         {
@@ -790,9 +811,9 @@
         },
         {
             "Name": "ty",
-            "Version": "1.4.0",
+            "Version": "1.5.0",
             "Source": "main",
-            "Updated": "\/Date(1797083389033)\/",
+            "Updated": "\/Date(1797516086115)\/",
             "Info": ""
         },
         {
@@ -820,14 +841,14 @@
             "Name": "uuremote",
             "Version": "4.50.0",
             "Source": "extras-cn",
-            "Updated": "\/Date(1796706463471)\/",
-            "Info": ""
+            "Updated": "\/Date(1797487151719)\/",
+            "Info": "Held package"
         },
         {
             "Name": "uv",
-            "Version": "0.13.15",
+            "Version": "0.14.0",
             "Source": "main",
-            "Updated": "\/Date(1797081930417)\/",
+            "Updated": "\/Date(1797569405432)\/",
             "Info": ""
         },
         {
@@ -846,23 +867,23 @@
         },
         {
             "Name": "vscode",
-            "Version": "1.150.0",
+            "Version": "1.151.0",
             "Source": "extras",
-            "Updated": "\/Date(1796882720492)\/",
-            "Info": ""
+            "Updated": "\/Date(1797357241860)\/",
+            "Info": "Held package"
         },
         {
             "Name": "vsearch",
-            "Version": "2.32.0",
+            "Version": "2.33.0",
             "Source": "main-plus",
-            "Updated": "\/Date(1789818988951)\/",
+            "Updated": "\/Date(1797487354550)\/",
             "Info": ""
         },
         {
             "Name": "wechat",
-            "Version": "4.2.1.53",
+            "Version": "4.2.1.57",
             "Source": "extras",
-            "Updated": "\/Date(1797257089576)\/",
+            "Updated": "\/Date(1797647235040)\/",
             "Info": ""
         },
         {
@@ -874,9 +895,9 @@
         },
         {
             "Name": "windows-terminal",
-            "Version": "1.25.3131.0",
+            "Version": "1.25.3521.0",
             "Source": "extras",
-            "Updated": "\/Date(1794384024529)\/",
+            "Updated": "\/Date(1797648063900)\/",
             "Info": ""
         },
         {
@@ -891,13 +912,6 @@
             "Version": "0.15.2",
             "Source": "extras-plus",
             "Updated": "\/Date(1797177233852)\/",
-            "Info": ""
-        },
-        {
-            "Name": "wpsoffice",
-            "Version": "12.2.0.21179",
-            "Source": "extras",
-            "Updated": "\/Date(1792505170493)\/",
             "Info": ""
         },
         {
@@ -930,9 +944,9 @@
         },
         {
             "Name": "zotero",
-            "Version": "10.0.10",
+            "Version": "10.0.11",
             "Source": "extras",
-            "Updated": "\/Date(1796443124516)\/",
+            "Updated": "\/Date(1797487279535)\/",
             "Info": ""
         },
         {

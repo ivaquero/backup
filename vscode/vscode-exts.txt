@@ -9,6 +9,7 @@ foam.foam-vscode
 golang.go
 julialang.language-julia
 mads-hartmann.bash-ide-vscode
+marimo-team.vscode-marimo
 mathworks.language-matlab
 ms-python.python
 ms-python.vscode-python-envs
@@ -27,5 +28,4 @@ rvben.rumdl
 snakemake.snakemake-lang
 tencent-cloud.coding-copilot
 tombi-toml.tombi
-vue.volar
 yzhang.markdown-all-in-one
