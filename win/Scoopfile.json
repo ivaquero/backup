@@ -9,19 +9,19 @@
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
             "Updated": {
-                "value": "\/Date(1797769528000)\/",
+                "value": "\/Date(1797856098000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月20日 20:25:28"
+                "DateTime": "2026年12月21日 20:28:18"
             },
-            "Manifests": 1761
+            "Manifests": 1764
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
             "Updated": {
-                "value": "\/Date(1797769520000)\/",
+                "value": "\/Date(1797856212000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月20日 20:25:20"
+                "DateTime": "2026年12月21日 20:30:12"
             },
             "Manifests": 2484
         },
@@ -39,9 +39,9 @@
             "Name": "extras-cn",
             "Source": "https://github.com/Scoopforge/Extras-CN",
             "Updated": {
-                "value": "\/Date(1797700416000)\/",
+                "value": "\/Date(1797850399000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月20日 1:13:36"
+                "DateTime": "2026年12月21日 18:53:19"
             },
             "Manifests": 94
         },
@@ -49,9 +49,9 @@
             "Name": "extras-plus",
             "Source": "https://github.com/Scoopforge/Extras-Plus",
             "Updated": {
-                "value": "\/Date(1797743186000)\/",
+                "value": "\/Date(1797853195000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月20日 13:06:26"
+                "DateTime": "2026年12月21日 19:39:55"
             },
             "Manifests": 73
         },
@@ -59,9 +59,9 @@
             "Name": "main-plus",
             "Source": "https://github.com/Scoopforge/Main-Plus",
             "Updated": {
-                "value": "\/Date(1797700131000)\/",
+                "value": "\/Date(1797832018000)\/",
                 "DisplayHint": 2,
-                "DateTime": "2026年12月20日 1:08:51"
+                "DateTime": "2026年12月21日 13:46:58"
             },
             "Manifests": 43
         }
@@ -97,9 +97,9 @@
         },
         {
             "Name": "baidunetdisk",
-            "Version": "8.11.2.101",
+            "Version": "8.11.7.101",
             "Source": "extras-cn",
-            "Updated": "\/Date(1796794838604)\/",
+            "Updated": "\/Date(1797820362964)\/",
             "Info": ""
         },
         {
@@ -139,17 +139,17 @@
         },
         {
             "Name": "chatgpt",
-            "Version": "26.1209.5187.0",
+            "Version": "26.1215.2850.0",
             "Source": "extras",
-            "Updated": "\/Date(1797176064055)\/",
-            "Info": "Held package"
+            "Updated": "\/Date(1797859261268)\/",
+            "Info": ""
         },
         {
             "Name": "codex",
-            "Version": "0.178.0",
+            "Version": "0.179.0",
             "Source": "main",
-            "Updated": "\/Date(1797391394502)\/",
-            "Info": "Held package"
+            "Updated": "\/Date(1797859399234)\/",
+            "Info": ""
         },
         {
             "Name": "cuda",
@@ -188,9 +188,9 @@
         },
         {
             "Name": "draw.io",
-            "Version": "32.8.8",
+            "Version": "33.0.6",
             "Source": "extras",
-            "Updated": "\/Date(1797328923852)\/",
+            "Updated": "\/Date(1797820933764)\/",
             "Info": ""
         },
         {
@@ -369,13 +369,6 @@
             "Info": ""
         },
         {
-            "Name": "hyperframes-studio",
-            "Version": "1846",
-            "Source": "extras-plus",
-            "Updated": "\/Date(1797752697090)\/",
-            "Info": "Held package"
-        },
-        {
             "Name": "i4tools",
             "Version": "9.25.017",
             "Source": "extras-cn",
@@ -433,9 +426,9 @@
         },
         {
             "Name": "llmfit",
-            "Version": "1.1.26",
+            "Version": "1.1.27",
             "Source": "main",
-            "Updated": "\/Date(1797267431914)\/",
+            "Updated": "\/Date(1797858396812)\/",
             "Info": ""
         },
         {
@@ -454,9 +447,9 @@
         },
         {
             "Name": "magpie-ai",
-            "Version": "0.1.6157",
+            "Version": "0.1.6651",
             "Source": "extras",
-            "Updated": "\/Date(1797233734114)\/",
+            "Updated": "\/Date(1797820882060)\/",
             "Info": ""
         },
         {
@@ -538,9 +531,9 @@
         },
         {
             "Name": "ollama-full",
-            "Version": "0.40.22",
+            "Version": "0.40.25",
             "Source": "extras",
-            "Updated": "\/Date(1797398628407)\/",
+            "Updated": "\/Date(1797849598510)\/",
             "Info": "Held package"
         },
         {
@@ -692,9 +685,9 @@
         },
         {
             "Name": "rumdl",
-            "Version": "0.4.2",
+            "Version": "0.4.3",
             "Source": "main",
-            "Updated": "\/Date(1797049514028)\/",
+            "Updated": "\/Date(1797820787109)\/",
             "Info": ""
         },
         {
@@ -789,13 +782,6 @@
             "Info": ""
         },
         {
-            "Name": "termscp",
-            "Version": "1.2.3",
-            "Source": "main",
-            "Updated": "\/Date(1795923750935)\/",
-            "Info": ""
-        },
-        {
             "Name": "tlrc",
             "Version": "1.13.1",
             "Source": "main",
@@ -839,10 +825,10 @@
         },
         {
             "Name": "uuremote",
-            "Version": "4.50.0",
+            "Version": "4.51.0",
             "Source": "extras-cn",
-            "Updated": "\/Date(1797487151719)\/",
-            "Info": "Held package"
+            "Updated": "\/Date(1797850369426)\/",
+            "Info": ""
         },
         {
             "Name": "uv",
@@ -919,13 +905,6 @@
             "Version": "1.2.1",
             "Source": "main-plus",
             "Updated": "\/Date(1781857157417)\/",
-            "Info": ""
-        },
-        {
-            "Name": "yazi",
-            "Version": "26.9.1",
-            "Source": "main",
-            "Updated": "\/Date(1788278764719)\/",
             "Info": ""
         },
         {

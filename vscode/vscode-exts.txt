@@ -20,7 +20,6 @@ ms-vscode.cpptools
 ms-vscode.remote-explorer
 myriad-dreamin.tinymist
 pkief.material-icon-theme
-platformio.platformio-ide
 qcz.text-power-tools
 redhat.vscode-xml
 redhat.vscode-yaml
