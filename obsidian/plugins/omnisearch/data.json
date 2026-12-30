@@ -17,6 +17,8 @@
   "vimLikeNavigationShortcut": false,
   "ribbonIcon": true,
   "showExcerpt": true,
+  "showFilePath": true,
+  "showTags": false,
   "maxEmbeds": 5,
   "renderLineReturnInExcerpts": true,
   "excerptSkipFrontmatter": true,
